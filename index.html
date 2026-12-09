@@ -7,6 +7,21 @@
 <body><header><strong>🔧 MANUAL <span>MECÁNICA 3D</span></strong><div class="muted">APRENDE · EXPLORA · COMPRENDE</div></header>
 <main><div class="viewer"><div class="top"><div><h1>Explorador de automóvil</h1><div class="muted">Vehículo de combustión · visor 3D interactivo</div></div><span class="pill">MODELO 3D</span></div><div id="stage"><div class="hint">Arrastra para girar · rueda para zoom · selecciona una pieza</div></div><div class="toolbar"><button id="reset">Centrar vista</button><button id="explode" class="primary">Modo despiece: OFF</button><button id="spin">Giro automático: OFF</button><span class="muted" id="status">Cargando modelo 3D…</span></div></div>
 <aside class="panel"><section><h2>Componentes principales</h2><div class="muted">Selecciona una ficha para aprender sobre cada sistema.</div><div class="partlist" id="parts" style="margin-top:11px"></div></section><section><h2>Ficha técnica</h2><div id="detail"><div class="eyebrow">Explora el vehículo</div><div class="name">Selecciona un componente</div><div class="desc">Consulta su función, funcionamiento, ubicación y fallas habituales.</div></div></section><section><h2>Controles</h2><div class="desc"><span class="pill">Girar</span> arrastra con el ratón<br><span class="pill">Zoom</span> usa la rueda<br><span class="pill">Despiece</span> separa visualmente el modelo cuando el archivo 3D contiene piezas independientes</div></section></aside></main>
+
+<section class="engine-module" style="max-width:1500px;margin:0 auto 24px;padding:0 20px">
+  <div class="viewer" style="border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#142235,#0e1825);overflow:hidden">
+    <div class="top" style="padding:16px 19px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><h1>Motor por dentro · 4 cilindros en línea</h1><div class="muted">Modelo mecánico interactivo con piezas identificadas y movimiento real</div></div>
+      <a href="https://engx3d.com/atlas#m=carengine" target="_blank" rel="noopener" style="color:var(--cyan)">Abrir a pantalla completa ↗</a>
+    </div>
+    <div style="padding:14px 16px 8px;color:#c8d6e4;font-size:13px">
+      Arrastra para girar · usa la rueda para acercar · selecciona una pieza para inspeccionarla · utiliza Play para ver el motor funcionar y Explode para separar sus componentes.
+    </div>
+    <iframe src="https://engx3d.com/atlas#m=carengine" title="Atlas 3D interactivo del motor de gasolina" loading="lazy" allow="fullscreen; autoplay" allowfullscreen style="display:block;width:100%;height:820px;border:0;background:#0b1420"></iframe>
+    <div style="padding:12px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)">Modelo Engine-X de Parth Parmar · 111 piezas identificadas · uso educativo no comercial bajo licencia CC BY-NC 4.0. Atribución: Engine-X by Parth Parmar (engx3d.com).</div>
+  </div>
+</section>
+
 <footer>Modelo 3D de referencia: Khronos glTF Sample Assets, CarConcept (licencia CC BY 4.0). Requiere conexión a internet. Contenido educativo general; las configuraciones y ubicaciones pueden variar por marca, modelo y año.</footer>
 <script type="module">
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
